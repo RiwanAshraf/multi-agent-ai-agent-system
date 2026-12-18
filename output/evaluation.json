@@ -1,0 +1,77 @@
+{
+  "runs": [
+    {
+      "run": 1,
+      "crashed": false,
+      "approved": true,
+      "rounds": 1,
+      "total_s": 6.1,
+      "retrieval_s": 1.1,
+      "accuracy": 100,
+      "missing": []
+    },
+    {
+      "run": 2,
+      "crashed": false,
+      "approved": true,
+      "rounds": 1,
+      "total_s": 13.0,
+      "retrieval_s": 8.3,
+      "accuracy": 100,
+      "missing": []
+    },
+    {
+      "run": 3,
+      "crashed": false,
+      "approved": true,
+      "rounds": 1,
+      "total_s": 15.7,
+      "retrieval_s": 4.3,
+      "accuracy": 100,
+      "missing": []
+    },
+    {
+      "run": 4,
+      "crashed": false,
+      "approved": true,
+      "rounds": 2,
+      "total_s": 8.8,
+      "retrieval_s": 1.2,
+      "accuracy": 100,
+      "missing": []
+    },
+    {
+      "run": 5,
+      "crashed": false,
+      "approved": true,
+      "rounds": 1,
+      "total_s": 8.6,
+      "retrieval_s": 4.2,
+      "accuracy": 100,
+      "missing": []
+    }
+  ],
+  "failure_cases": [
+    {
+      "case": "PDF missing",
+      "crashed": false,
+      "approved": true,
+      "briefing_chars": 2227,
+      "total_s": 14.7
+    },
+    {
+      "case": "Both live APIs dead",
+      "crashed": false,
+      "approved": true,
+      "briefing_chars": 2592,
+      "total_s": 26.7
+    },
+    {
+      "case": "Sales file missing",
+      "crashed": false,
+      "approved": true,
+      "briefing_chars": 2110,
+      "total_s": 6.0
+    }
+  ]
+}
